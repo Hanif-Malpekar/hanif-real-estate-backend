@@ -1,0 +1,23 @@
+[
+  {
+    "id": "d1060878-e3ba-4cb4-a52b-9f05d1a29e4a",
+    "name": "Zainab",
+    "email": "accesszainab@gmail.com",
+    "password": "$2a$10$nJpStkduRUCJo32IXvQBKuxkjKEMqVuhjjvbyf85QZ8HLbqj9oOoS",
+    "createdAt": "2026-06-01T09:33:41.272Z"
+  },
+  {
+    "id": "61b09650-723b-4b3e-af0c-fbe150590f5b",
+    "name": "Juwayriya",
+    "email": "accessjuwayriya@gmail.com",
+    "password": "$2a$10$B7Nnuu7FzhOuk9CW6TLzwePKjgNBb82WMRRYXxID.DN2lDhLGn./6",
+    "createdAt": "2026-06-01T09:45:21.586Z"
+  },
+  {
+    "id": "6dab772e-1a43-43f3-a6da-77b10b2147f5",
+    "name": "Sohail",
+    "email": "sayedsohail150@gmail.com",
+    "password": "$2a$10$dUWiYMMudgPUsfuWvvfBpukFiGNBtkffWykpNiZoUZ5nmFTlh4/Tm",
+    "createdAt": "2026-06-03T05:19:17.072Z"
+  }
+]
